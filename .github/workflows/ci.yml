@@ -4,9 +4,9 @@ name: CI
 # 原 lint.yml（ruff / button-config-check）与 import-test.yml（import-smoke）
 # 合并于此，三者均为 push / pull_request 触发，直接作为 PR 的 check 显示。
 #
-# 其余 workflow（docker-publish / git-over-cdn-* / sync2 / ai-issue-labeler）
+# 其余 workflow（docker-publish / sync2 / ai-issue-labeler）
 # 触发条件与职责不同（tags 发布、master 镜像、issues 自动化），保持独立，
-# 不并入本工作流。
+# 不并入本工作流。原 Git over CDN 发布流水线因缺少 CDN 凭据已移除。
 
 on: [push, pull_request]
 
